@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nordic Build & Tech OÜ — Digiehitus, BIM ja konstruktsioon</title>
+  <meta name="description" content="Nordic Build & Tech OÜ — ehitusettevõte, mis ühendab klassikalise ehituse, BIM-koordineerimise ja nutikad töövood. Tallinn, Estonia." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1b22;        /* tume sinakas taust nagu maketis */
+      --brand:#f5b301;     /* kollane aktsent */
+      --ink:#14181b;
+      --muted:#6b7680;
+      --card:#ffffff;
+      --soft:#f4f6f8;
+      --radius:16px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#1b242c;background:#fff;line-height:1.55}
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+    /* topbar */
+    header{background:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid #e7ecef}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+    .brand{display:flex;gap:10px;align-items:center;font-weight:800}
+    .brand i{display:inline-block;width:28px;height:28px;background:var(--brand);border-radius:6px}
+    nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0}
+    .btn{display:inline-flex;align-items:center;gap:8px;background:var(--brand);color:#000;font-weight:700;border:none;border-radius:10px;padding:12px 18px;cursor:pointer;box-shadow:0 6px 20px rgba(245,179,1,.25)}
+    .btn.outline{background:transparent;color:#fff;border:1.5px solid #33444f}
+    /* hero */
+    .hero{background:var(--bg);color:#fff}
+    .hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center;padding:64px 20px}
+    .eyebrow{letter-spacing:.12em;text-transform:uppercase;font-size:.82rem;color:#7a8b96;margin-bottom:8px}
+    h1{font-size:48px;line-height:1.1;margin:8px 0 14px}
+    .lead{color:#bdc7ce;max-width:560px}
+    .cta{display:flex;gap:12px;margin-top:24px}
+    .heroimg{justify-self:end}
+    .heroimg img{width:100%;max-width:420px;border-radius:22px;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+    /* sections */
+    section{padding:64px 0}
+    h2{font-size:32px;margin:0 0 12px}
+    .sub{color:var(--muted);margin:0 0 28px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+    .card{background:var(--card);border:1px solid #ebeff3;border-radius:var(--radius);padding:18px;box-shadow:0 10px 30px rgba(12,23,33,.04)}
+    .card h3{margin:6px 0 6px;font-size:20px}
+    .card p{margin:6px 0;color:#4b5862}
+    .pill{display:inline-block;font-size:.82rem;color:#2b343b;background:var(--soft);border-radius:999px;padding:6px 10px;margin-bottom:10px}
+    .step{display:flex;gap:14px;align-items:flex-start}
+    .num{min-width:36px;height:36px;border-radius:10px;background:#0f1b22;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
+    /* contact */
+    .contact{background:#0f1418 url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1920&auto=format&fit=crop') center/cover no-repeat;position:relative}
+    .contact::after{content:"";position:absolute;inset:0;background:rgba(15,27,34,.80)}
+    .contact .wrap{position:relative}
+    .form{background:#0f1b22;border:1px solid #20303b;color:#e6eef3;border-radius:18px;padding:22px}
+    .form label{display:block;font-size:.9rem;color:#b5c1c9;margin:12px 0 6px}
+    .form input,.form textarea{width:100%;padding:12px 14px;border-radius:10px;border:1px solid #2b3b46;background:#0b1318;color:#eaf2f7}
+    .form textarea{min-height:120px;resize:vertical}
+    .form .btn{background:var(--brand)}
+    footer{background:#0f1b22;color:#c4d0d8;padding:26px 0;border-top:1px solid #20303b}
+    footer a{color:#fff}
+    .footgrid{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center}
+    /* responsive */
+    @media (max-width:920px){
+      .hero .wrap{grid-template-columns:1fr;gap:18px}
+      .heroimg{justify-self:start}
+      .grid-3{grid-template-columns:1fr 1fr}
+    }
+    @media (max-width:640px){
+      h1{font-size:36px}
+      .grid-3,.grid-2{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="brand"><i></i> Nordic Build & Tech</div>
+    <nav>
+      <ul>
+        <li><a href="#meist">Meist</a></li>
+        <li><a href="#teenused">Teenused</a></li>
+        <li><a href="#voimekus">Miks meie</a></li>
+        <li><a href="#protsess">Tööprotsess</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+    <a class="btn" href="#kontakt">Võta ühendust</a>
+  </div>
+</header>
+
+<!-- 1. HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Ehitus + Digitehnoloogia</div>
+      <h1>Ehitatame targalt. Püsivalt. Järjekindlalt.</h1>
+      <p class="lead">
+        Nordic Build & Tech OÜ ühendab töömaal tõestatud meeskonna, BIM-koordineerimise ja selged töövood.
+        Me toome projekti nähtavuse varases faasis, et objekt valmiks õigeaegselt ja ilma üllatusteta.
+      </p>
+      <div class="cta">
+        <a class="btn" href="#teenused">Vaata teenuseid</a>
+        <a class="btn outline" href="#meist">Kuidas töötame</a>
+      </div>
+    </div>
+    <div class="heroimg">
+      <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1200&auto=format&fit=crop" alt="Kaasaegne ehitus ja BIM">
+    </div>
+  </div>
+</section>
+
+<!-- 2. ABOUT -->
+<section id="meist">
+  <div class="wrap">
+    <h2>Tere tulemast — lahendus, mitte lihtsalt töömehed</h2>
+    <p class="sub">
+      Meie fookus on korter- ja ärihoonete ehitus, rekonstrueerimine ning konstruktsioonide tugevdamine,
+      mida juhib täpne mudelipõhine planeerimine.
+    </p>
+    <div class="grid-2">
+      <div class="card">
+        <span class="pill">Meist</span>
+        <p>
+          Nordic Build & Tech alustas kui konstruktsioonitiim, kes väsis “viimase hetke üllatustest”.
+          Täna koordineerime projekte BIM-keskkonnas (Revit, Navisworks), sulgeme konfliktid enne
+          töömaad ja hoiame tellijale eelarve läbipaistva. Meie objektijuhid on praktikud:
+          inseneritaust, selge suhtlus, null bürokraatiat üleliigselt. Tähtajad on meie
+          konkurentsieelis — oleme tarninud 14 kuuga 8-korruselise hoone, sh fassaad ja tehnosüsteemid,
+          ilma öötööta ja lisaarveteta.
+        </p>
+      </div>
+      <div class="card">
+        <img src="main.jpg" alt="Ehitusobjekt" style="width:100%;border-radius:12px;margin-bottom:10px">
+         <p style="color:#4b5862">
+          Meil on partnervõrgustik teraskarkassi, betooni ja MEP-paigalduse jaoks. Kasutame ühiskeskkonda
+          (BIM 360) nii projekteerijate kui ka alltöövõtjatega — kõik muudatused ja päringud liiguvad
+          ühe kanali kaudu, et vältida info kadumist.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. SERVICES -->
+<section id="teenused" style="background:var(--soft)">
+  <div class="wrap">
+    <h2>Praktilised teenused, mis viivad objekti finišisse</h2>
+    <p class="sub">Kolm sammu, millega katame nii projekteerimise kui ka ehituse vajadused.</p>
+
+    <div class="grid-3">
+      <div class="card">
+        <span class="pill">BIM-koordineerimine</span>
+        <h3>Kokkupõrgete nullimine enne töömaad</h3>
+        <p>
+          Paneme arhitektuuri, konstruktsiooni ja MEP-mudelid kokku, leiame konfliktid ja fikseerime
+          vastutajad. Koostame paigaldusjärjekorra ning materjaliväljavõtted, mis vähendavad ülehankeid
+          ja seisakuid.
+        </p>
+      </div>
+      <div class="card">
+        <span class="pill">Peatöövõtt</span>
+        <h3>“Võtmed kätte” korter- ja ärihooned</h3>
+        <p>
+          Korraldame objekti algusest lõpuni: ajagraafik, eelarve, alltöövõtjad ja kvaliteedikontroll.
+          Oleme tugevad betoon- ja teraskonstruktsioonides ning rekonstrueerimises toimivas hoones.
+        </p>
+      </div>
+      <div class="card">
+        <span class="pill">Konstruktsioonide tugevdamine</span>
+        <h3>Sillad, vahelaed, postid — ohutult ja dokumenteeritult</h3>
+        <p>
+          Teeme ekspertiisi, koostame tugevdamisprojektid ja teostame tööd sertifitseeritud tehnoloogiaga
+          (FRP, teras). Kõik toimingud logitakse objekti digitaalpäevikusse tellija järelevalve jaoks.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. ADVANTAGES -->
+<section id="voimekus">
+  <div class="wrap">
+    <h2>Miks tellijad valivad just meid</h2>
+    <p class="sub">Kolm eelist, mida kaitseme igas lepingus.</p>
+
+    <div class="grid-3">
+      <div class="card">
+        <h3>Prognoositav tähtaeg</h3>
+        <p>
+          Planeerime kriitilise tee koos tarnijatega ja lukustame otsused varases faasis.
+          Kui mudelis tekib muutus, jõuab see graafikusse ja eelarvesse samal päeval.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Läbipaistev eelarve</h3>
+        <p>
+          Tellija näeb BIM-mudelist reaalset mahtu; pakkumised võrdleme samal alusandmestikul.
+          Lisatööd kinnitatakse enne teostust, mitte pärast.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Insenerid objektil</h3>
+        <p>
+          Objektijuhid oskavad nii arvutada kui ka juhtida. See tähendab vähem “vahemehi”
+          ja kiireid vastuseid töömaal.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. PROCESS -->
+<section id="protsess" style="background:var(--soft)">
+  <div class="wrap">
+    <h2>Kuidas meiega töö käib</h2>
+    <p class="sub">Kolm etappi, selged väljundid ja üks kontaktkanal.</p>
+
+    <div class="grid-3">
+      <div class="card step">
+        <div class="num">1</div>
+        <div>
+          <h3>Lähteülesanne & audit</h3>
+          <p>Koondame olemasolevad projektid ja teeme mudeliauditi. Kaardistame riskid,
+            lukustame eelarveraami ning lepime kokku suhtlusriistad (BIM 360, Procore või Alternatiiv).</p>
+        </div>
+      </div>
+      <div class="card step">
+        <div class="num">2</div>
+        <div>
+          <h3>Koordineerimine & ettevalmistus</h3>
+          <p>Teeme kokkupõrgete analüüsi, kinnitame paigaldusjärjekorra ja tarnegraafiku.
+            Tellija saab läbiva nähtavuse: iganädalane mudeli-snapshot ja progressiraport.</p>
+        </div>
+      </div>
+      <div class="card step">
+        <div class="num">3</div>
+        <div>
+          <h3>Teostus & üleandmine</h3>
+          <p>Ehitus käib lukustatud tööpakettide kaupa. Kvaliteet fikseeritakse fotode ja
+            kontroll-checklistidega. Üleandmisel saab tellija hooldusmudeli ja garantiiplaani.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. CONTACT FORM -->
+<section id="kontakt" class="contact">
+  <div class="wrap">
+    <div style="display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:start">
+      <div style="color:#eaf2f7">
+        <h2 style="color:#fff">Räägime teie projektist</h2>
+        <p class="sub" style="color:#c7d3db">
+          Kirjutage meile lühidalt: mis on objekti tüüp, millal soovite alustada ja milline on soovitud
+          valmidus. Vastame samal tööpäeval.
+        </p>
+
+        <div class="card" style="background:#0b1318;border-color:#1f2c35;color:#cfe0e8">
+          <h3 style="margin:0 0 6px;color:#fff">Kontakt</h3>
+          <p style="margin:6px 0">Nordic Build & Tech OÜ</p>
+          <p style="margin:6px 0">Aadress: Kopli 27, 10412 Tallinn</p>
+          <p style="margin:6px 0">E-post: <a href="mailto:info@nordicbuildtech.ee">info@nordicbuildtech.ee</a></p>
+        </div>
+      </div>
+
+      <form class="form">
+        <!-- Fraasid vormi jaoks -->
+        <label for="nimi">Teie nimi</label>
+        <input id="nimi" type="text" placeholder="Ettevõte või kontaktisik">
+
+        <label for="email">E-post</label>
+        <input id="email" type="email" placeholder="nimi@ettevote.ee">
+
+        <label for="teema">Projekti teema</label>
+        <input id="teema" type="text" placeholder="Nt. büroohoone rekonstrueerimine, BIM koordineerimine">
+
+        <label for="sonum">Sõnum</label>
+        <textarea id="sonum" placeholder="Kirjeldage lühidalt eesmärki, tähtaega ja eelarveraami."></textarea>
+
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
+          <span class="pill">“Soovin hinnangut 5 tööpäeva jooksul”</span>
+          <span class="pill">“Vajan BIM-auditit olemasolevale projektile”</span>
+          <span class="pill">“Huvi peatöövõtu vastu — võtmed kätte”</span>
+        </div>
+
+        <div style="margin-top:16px">
+          <button class="btn" type="submit">Saada päring</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footgrid">
+    <div>© 2025 Nordic Build & Tech OÜ — Kõik õigused kaitstud</div>
+    <div><a href="#meist">Meist</a> · <a href="#teenused">Teenused</a> · <a href="#kontakt">Kontakt</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
